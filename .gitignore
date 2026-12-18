@@ -1,0 +1,13 @@
+# 1. Ignore everything by default
+*
+
+# 2. Allow directories (necessary to traverse to files)
+!*/
+
+# 3. Allow essential project files
+!.gitignore
+!README.md
+!decisions.md
+!go.mod
+!go.sum
+!*.go
